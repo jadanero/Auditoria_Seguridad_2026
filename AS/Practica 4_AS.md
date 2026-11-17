@@ -1,6 +1,6 @@
 Encendemos la máquina en el docker y tenemos que hacer descubrimiento sobre ella. Para ello como sabemos que está en la misma red local hacemos:
 ```
-sudo arp-scan -I <Interfaz_docker> --localhost
+sudo arp-scan -I <Interfaz_docker> --localnet
 ```
 Con esto descubrimos su `ip` `192.168.10.23`
 
