@@ -81,6 +81,11 @@ iface enp0s8 inet static 
 	address 192.168.56.254
 	netmask 255.255.255.0
 ```
+
+```
+systemctl restart networking
+```
+
 Habilitar `port-forwarding` para el reenvio de paquetes
 ```bash
 sudo sysctl -w net.ipv4.ip_forward=1
@@ -101,7 +106,7 @@ sudo apt update && sudo apt install iptables iptables-persistent -y
 ```
 
 ```bash
-iptables -t nat -A <POSTROUTING> -o enp0s3 -j <MASQUERADE>
+iptables -t nat -A POSTROUTING -o enp0s3 -j MASQUERADE
 ```
 
 Por ultimo tenemos que guardar la regla para que quede persistente si rebooteamos

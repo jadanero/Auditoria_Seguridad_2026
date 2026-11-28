@@ -1,6 +1,6 @@
 Encendemos la máquina en el docker y tenemos que hacer descubrimiento sobre ella. Para ello como sabemos que está en la misma red local hacemos:
 ```
-sudo arp-scan -I <Interfaz_docker> --localhost
+sudo arp-scan -I <Interfaz_docker> --localnet
 ```
 Con esto descubrimos su `ip` `192.168.10.23`
 
@@ -12,6 +12,9 @@ sudo nmap -sS -p- -n -Pn --min-rate <N> <TARGET_IP>
 Ahora haremos un scaneo de los servicios que están corriendo:
 ```
 sudo nmap -sCV -p22,110,139,143,445,993,995,4443,8080,10021 <TARGET_IP>
+```
+
+```
 AS{apachessl_NMAPCHECK}
 ```
 Encontramos una #flag 
