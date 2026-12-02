@@ -1,0 +1,2 @@
+- [ ] Estado de seguridad. Controles asociados. [Riesgos_Analisis.xlsx](https://unavarra-my.sharepoint.com/:x:/r/personal/garnica_139755_e_unavarra_es/Documents/GOBERNANZA%20TRABAJO%20FINAL/Riesgos_Analisis.xlsx?d=w8f6b9fa615f745b09bdc41dbf3a41a50&csf=1&web=1&e=U3lWEW)]
+- [ ] 
